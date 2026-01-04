@@ -1,0 +1,77 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background: #1a0a1a;
+    background: linear-gradient(to bottom, #4e0d0d, #1a0a1a);
+    font-family: 'Georgia', serif;
+    color: white;
+    overflow: hidden;
+    height: 100vh;
+}
+
+.page {
+    display: none;
+    height: 100vh;
+    width: 100vw;
+    padding: 20px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: absolute;
+    top: 0; left: 0;
+}
+
+.page.active { display: flex; }
+
+.glow { text-shadow: 0 0 10px #ff2a6d, 0 0 20px #ff2a6d; margin-bottom: 20px; }
+
+.countdown-box { background: rgba(255, 42, 109, 0.15); border: 1px solid #ff2a6d; padding: 15px; border-radius: 10px; margin-bottom: 30px; }
+
+.menu-grid { display: flex; flex-direction: column; gap: 15px; width: 260px; }
+
+.nav-btn {
+    padding: 12px;
+    background: #ff2a6d;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(255, 42, 109, 0.4);
+    transition: 0.3s;
+}
+
+.content-card {
+    background: rgba(255, 255, 255, 0.95);
+    color: #333;
+    padding: 25px;
+    border-radius: 20px;
+    max-width: 350px;
+    border: 3px solid #ff2a6d;
+}
+
+.scroll-text { height: 250px; overflow-y: auto; margin: 15px 0; font-size: 1rem; line-height: 1.6; text-align: left; }
+
+/* Photo Gallery */
+.photo-flex { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+.photo-slot { width: 100px; text-align: center; }
+.photo-slot img { width: 100%; border-radius: 10px; border: 2px solid #ff2a6d; transition: 0.3s; cursor: pointer; }
+.zoomed { transform: scale(2.2); z-index: 100; position: relative; }
+
+/* Cake CSS */
+.cake-container { position: relative; height: 180px; width: 200px; }
+.plate { width: 150px; height: 10px; background: #999; border-radius: 10px; position: absolute; bottom: 0; left: 25px; }
+.layer { position: absolute; border-radius: 5px 5px 0 0; }
+.layer-bottom { width: 100px; height: 40px; background: #ff4d6d; bottom: 10px; left: 50px; }
+.layer-middle { width: 80px; height: 35px; background: #ff758c; bottom: 50px; left: 60px; }
+.layer-top { width: 60px; height: 30px; background: #ffb3c1; bottom: 85px; left: 70px; }
+.candle { width: 8px; height: 25px; background: white; position: absolute; bottom: 115px; left: 96px; border-top: 2px solid red; }
+.flame { width: 10px; height: 15px; background: orange; border-radius: 50%; position: absolute; top: -15px; left: -1px; animation: flicker 0.1s infinite; }
+.knife { position: absolute; top: 50px; right: -20px; font-size: 30px; cursor: pointer; }
+
+@keyframes flicker { from { transform: scale(1); } to { transform: scale(1.2); } }
+.cut-animation { animation: cut 0.5s forwards; }
+@keyframes cut { 100% { transform: translate(-80px, 50px) rotate(-45deg); opacity: 0; } }
+
+.back-btn { background: #590d22; color: white; border: none; padding: 10px 20px; border-radius: 15px; margin-top: 10px; cursor: pointer; }

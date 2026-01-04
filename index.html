@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love, BHUMII ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="bg-music" loop>
+        <source src="slow-vibes.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="home-page" class="page active">
+        <h1 class="glow">HAPPY BIRTHDAY BHUMII... ❤️</h1>
+        <div class="countdown-box">
+            <p>Wait for the Big Day, My Love...</p>
+            <div id="timer">00d 00h 00m 00s</div>
+        </div>
+        
+        <div class="menu-grid">
+            <button class="nav-btn" onclick="openLetter()">💌 Read My Heart</button>
+            <button class="nav-btn" onclick="openMemories()">📸 Our Memories</button>
+            <button class="nav-btn" onclick="showPage('party-page')">🎉 Celebrate BHUMII</button>
+        </div>
+    </div>
+
+    <div id="letter-page" class="page">
+        <div class="content-card">
+            <h2 style="color: #ff2a6d;">Meri Jaan BHUMII Ke Liye 🌹</h2>
+            <div class="scroll-text">
+                <p>Meri pyari BHUMII,</p>
+                <p>Janamdin mubarak ho us ladki ko jisne meri puri duniya badal di! BHUMII, tum mere liye sirf meri girlfriend nahi, tum mera sukoon ho. Aaj ka din mere liye sabse special hai kyunki aaj hi ke din tum is duniya mein aayi thi.</p>
+                <p>Pata hai BHUMII, jab bhi main tumhari aankhon mein dekhta hoon, mujhe apna pura jahan dikhayi deta hai. Tumhari wo pyaari si smile aur tumhara mujhse ladna—BHUMII, in sab cheezon se mujhe har roz tumse naya wala pyaar ho jata hai. Tum meri life ka wo part ho jiske bina main incomplete hoon.</p>
+                <p>Main hamesha dua karta hoon ki BHUMII ko duniya ki har khushi mile. Main waada karta hoon ki main hamesha tumhare saath khada rahunga, chahe dhoop ho ya chaon. Tumhare sapne mere sapne hain, aur tumhari khushi meri zindagi ka maqsad hai.</p>
+                <p>Bas hamesha aise hi muskurati rehna BHUMII, kyunki tumhari smile hi meri jeene ki wajah hai. I love you more than words can say, meri BHUMII!</p>
+            </div>
+            <button class="back-btn" onclick="showPage('home-page')">🏠 Back to Us</button>
+        </div>
+    </div>
+
+    <div id="memories-page" class="page">
+        <h2 class="glow">BHUMII: My World ✨</h2>
+        <div class="photo-flex">
+            <div class="photo-slot">
+                <img src="P1.jpg" alt="BHUMII 1" onclick="zoomImg(this)">
+                <span>My Queen</span>
+            </div>
+            <div class="photo-slot">
+                <img src="P2.jpg" alt="BHUMII 2" onclick="zoomImg(this)">
+                <span>Pure Beauty</span>
+            </div>
+            <div class="photo-slot">
+                <img src="P3.jpg" alt="BHUMII 3" onclick="zoomImg(this)">
+                <span>Forever Mine</span>
+            </div>
+        </div>
+        <p style="margin-top: 15px; font-size: 0.8rem; color: #ff85a1;">(Tap photos to Zoom In/Out, BHUMII!)</p>
+        <button class="back-btn" onclick="showPage('home-page')">🏠 Back to Home</button>
+    </div>
+
+    <div id="party-page" class="page">
+        <h2 class="glow">MAKE A WISH, BHUMII 🎂</h2>
+        <div class="cake-container" id="cake-box" onclick="cutCake()">
+            <div class="cake">
+                <div class="plate"></div>
+                <div class="layer layer-bottom"></div>
+                <div class="layer layer-middle"></div>
+                <div class="layer layer-top"></div>
+                <div class="candle">
+                    <div class="flame" id="cake-flame"></div>
+                </div>
+            </div>
+            <div class="knife" id="cake-knife">🔪</div>
+        </div>
+        <p id="cake-instruction" style="margin-top: 20px; font-weight: bold; color: #ff2a6d;">
+            Tap the cake to cut it, BHUMII! ❤️
+        </p>
+        <button class="back-btn" onclick="showPage('home-page')">🏠 Back to Home</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
